@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+    <title>Frontend Mentor | Browser extensions manager UI</title>
+    <!-- ^ Fontawsome library -->
+    <link rel="stylesheet" href="./css/all.min.css" />
+    <!-- ^ Bootstrap css library -->
+    <link rel="stylesheet" href="./css/bootstrap.min.css" />
+    <!-- ^ myStyle Sheet -->
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body class="dark-mode-body">
+    <div
+      class="nav dark-mode-nav container d-flex justify-content-between align-items-center my-3 shadow"
+    >
+      <div class="image">
+        <img class="img-fluid" src="./assets/images/logo.svg" alt="" />
+      </div>
+      <div class="mood">
+        <div class="icon ms-auto">
+          <img
+            class="moon img-fluid d-none"
+            src="./assets/images/icon-moon.svg"
+            alt=""
+          />
+          <img
+            class="sun img-fluid d-block"
+            src="./assets/images/icon-sun.svg"
+            alt=""
+          />
+        </div>
+      </div>
+    </div>
+    <div
+      class="list container d-flex justify-content-between align-items-center"
+    >
+      <h2 class="dark-mode-head">Extensions List</h2>
+      <ul class="list-unstyled d-flex align-items-center gap-3">
+        <li id="all" class="active dark-mode-list">All</li>
+        <li id="active" class="dark-mode-list">Active</li>
+        <li id="inactive" class="dark-mode-list">Inactive</li>
+      </ul>
+    </div>
+    <div class="cards container">
+      <div class="inner row g-3">
+        <div class="cardMain col-12 col-md-6 col-lg-4">
+          <div class="inner2 container cad dark-mode-card">
+            <header class="d-flex align-items-start gap-3">
+              <img
+                class="img-fluid"
+                src="./assets/images/logo-devlens.svg"
+                alt=""
+              />
+              <div class="text">
+                <h4 class="dark-mode-head">DevLens</h4>
+                <p class="dark-mode-para">
+                  Quickly inspect page layouts and visualize element boundaries.
+                </p>
+              </div>
+            </header>
+            <footer
+              class="d-flex justify-content-between align-items-center pt-4"
+            >
+              <button class="dark-mode-button mt-4" id="remove" type="button">
+                Remove
+              </button>
+              <label>
+                <input type="checkbox" class="toggle-checkbox" checked />
+                <div class="toggle-switch"></div>
+              </label>
+            </footer>
+          </div>
+        </div>
+        <div class="cardMain col-12 col-md-6 col-lg-4">
+          <div class="inner2 container cad dark-mode-card">
+            <header class="d-flex align-items-start gap-3">
+              <img
+                class="img-fluid"
+                src="./assets/images/logo-style-spy.svg"
+                alt=""
+              />
+              <div class="text">
+                <h4 class="dark-mode-head">StyleSpy</h4>
+                <p class="dark-mode-para">
+                  Instantly analyze and copy CSS from any webpage element.
+                </p>
+              </div>
+            </header>
+            <footer
+              class="d-flex justify-content-between align-items-center pt-4"
+            >
+              <button class="dark-mode-button mt-4" id="remove" type="button">
+                Remove
+              </button>
+              <label>
+                <input type="checkbox" class="toggle-checkbox" checked />
+                <div class="toggle-switch"></div>
+              </label>
+            </footer>
+          </div>
+        </div>
+        <div class="cardMain col-12 col-md-6 col-lg-4">
+          <div class="inner2 container cad dark-mode-card">
+            <header class="d-flex align-items-start gap-3">
+              <img
+                class="img-fluid"
+                src="./assets/images/logo-speed-boost.svg"
+                alt=""
+              />
+              <div class="text">
+                <h4 class="dark-mode-head">SpeedBoost</h4>
+                <p class="dark-mode-para">
+                  Optimizes browser resource usage to accelerate pageloading.
+                </p>
+              </div>
+            </header>
+            <footer
+              class="d-flex justify-content-between align-items-center pt-4"
+            >
+              <button class="dark-mode-button mt-4" id="remove" type="button">
+                Remove
+              </button>
+              <label>
+                <input type="checkbox" class="toggle-checkbox" />
+                <div class="toggle-switch"></div>
+              </label>
+            </footer>
+          </div>
+        </div>
+        <div class="cardMain col-12 col-md-6 col-lg-4">
+          <div class="inner2 container cad dark-mode-card">
+            <header class="d-flex align-items-start gap-3">
+              <img
+                class="img-fluid"
+                src="./assets/images/logo-json-wizard.svg"
+                alt=""
+              />
+              <div class="text">
+                <h4 class="dark-mode-head">JSONWizard</h4>
+                <p class="dark-mode-para">
+                  Formats, validates, and prettifies JSON responses in-browser.
+                </p>
+              </div>
+            </header>
+            <footer
+              class="d-flex justify-content-between align-items-center pt-4"
+            >
+              <button class="dark-mode-button mt-4" id="remove" type="button">
+                Remove
+              </button>
+              <label>
+                <input type="checkbox" class="toggle-checkbox" checked />
+                <div class="toggle-switch"></div>
+              </label>
+            </footer>
+          </div>
+        </div>
+        <div class="cardMain col-12 col-md-6 col-lg-4">
+          <div class="inner2 container cad dark-mode-card">
+            <header class="d-flex align-items-start gap-3">
+              <img
+                class="img-fluid"
+                src="./assets/images/logo-tab-master-pro.svg"
+                alt=""
+              />
+              <div class="text">
+                <h4 class="dark-mode-head">TabMaster</h4>
+                <p class="dark-mode-para">
+                  Pro Organizes browser tabs into groups and sessions.
+                </p>
+              </div>
+            </header>
+            <footer
+              class="d-flex justify-content-between align-items-center pt-4"
+            >
+              <button class="dark-mode-button mt-4" id="remove" type="button">
+                Remove
+              </button>
+              <label>
+                <input type="checkbox" class="toggle-checkbox" checked />
+                <div class="toggle-switch"></div>
+              </label>
+            </footer>
+          </div>
+        </div>
+        <div class="cardMain col-12 col-md-6 col-lg-4">
+          <div class="inner2 container cad dark-mode-card">
+            <header class="d-flex align-items-start gap-3">
+              <img
+                class="img-fluid"
+                src="./assets/images/logo-viewport-buddy.svg"
+                alt=""
+              />
+              <div class="text">
+                <h4 class="dark-mode-head">ViewportBuddy</h4>
+                <p class="dark-mode-para">
+                  Simulates various screen resolutions directly within the
+                  browser.
+                </p>
+              </div>
+            </header>
+            <footer
+              class="d-flex justify-content-between align-items-center pt-4"
+            >
+              <button class="dark-mode-button mt-4" id="remove" type="button">
+                Remove
+              </button>
+              <label>
+                <input type="checkbox" class="toggle-checkbox" />
+                <div class="toggle-switch"></div>
+              </label>
+            </footer>
+          </div>
+        </div>
+        <div class="cardMain col-12 col-md-6 col-lg-4">
+          <div class="inner2 container cad dark-mode-card">
+            <header class="d-flex align-items-start gap-3">
+              <img
+                class="img-fluid"
+                src="./assets/images/logo-markup-notes.svg"
+                alt=""
+              />
+              <div class="text">
+                <h4 class="dark-mode-head">Markup Notes</h4>
+                <p class="dark-mode-para">
+                  Enables annotation and notes directly on to webpages for
+                  collaborative debugging.
+                </p>
+              </div>
+            </header>
+            <footer
+              class="d-flex justify-content-between align-items-center pt-2"
+            >
+              <button class="dark-mode-button mt-3" id="remove" type="button">
+                Remove
+              </button>
+              <label>
+                <input type="checkbox" class="toggle-checkbox" checked />
+                <div class="toggle-switch"></div>
+              </label>
+            </footer>
+          </div>
+        </div>
+        <div class="cardMain col-12 col-md-6 col-lg-4">
+          <div class="inner2 container cad dark-mode-card">
+            <header class="d-flex align-items-start gap-3">
+              <img
+                class="img-fluid"
+                src="./assets/images/logo-grid-guides.svg"
+                alt=""
+              />
+              <div class="text">
+                <h4 class="dark-mode-head">GridGuides</h4>
+                <p class="dark-mode-para">
+                  Overlay customizable grids and alignment guides on any
+                  webpage.
+                </p>
+              </div>
+            </header>
+            <footer
+              class="d-flex justify-content-between align-items-center pt-4"
+            >
+              <button class="dark-mode-button mt-4" id="remove" type="button">
+                Remove
+              </button>
+              <label>
+                <input type="checkbox" class="toggle-checkbox" />
+                <div class="toggle-switch"></div>
+              </label>
+            </footer>
+          </div>
+        </div>
+        <div class="cardMain col-12 col-md-6 col-lg-4">
+          <div class="inner2 container cad dark-mode-card">
+            <header class="d-flex align-items-start gap-3">
+              <img
+                class="img-fluid"
+                src="./assets/images/logo-palette-picker.svg"
+                alt=""
+              />
+              <div class="text">
+                <h4 class="dark-mode-head">Palette Picker</h4>
+                <p class="dark-mode-para">
+                  Instantly extracts color palettes from any webpage.
+                </p>
+              </div>
+            </header>
+            <footer
+              class="d-flex justify-content-between align-items-center pt-4"
+            >
+              <button class="dark-mode-button mt-4" id="remove" type="button">
+                Remove
+              </button>
+              <label>
+                <input type="checkbox" class="toggle-checkbox" checked />
+                <div class="toggle-switch"></div>
+              </label>
+            </footer>
+          </div>
+        </div>
+        <div class="cardMain col-12 col-md-6 col-lg-4">
+          <div class="inner2 container cad dark-mode-card">
+            <header class="d-flex align-items-start gap-3">
+              <img
+                class="img-fluid"
+                src="./assets/images/logo-link-checker.svg"
+                alt=""
+              />
+              <div class="text">
+                <h4 class="dark-mode-head">LinkChecker</h4>
+                <p class="dark-mode-para">
+                  Scans and highlights broken links on any page.
+                </p>
+              </div>
+            </header>
+            <footer
+              class="d-flex justify-content-between align-items-center pt-4"
+            >
+              <button class="dark-mode-button mt-4" id="remove" type="button">
+                Remove
+              </button>
+              <label>
+                <input type="checkbox" class="toggle-checkbox" />
+                <div class="toggle-switch"></div>
+              </label>
+            </footer>
+          </div>
+        </div>
+        <div class="cardMain col-12 col-md-6 col-lg-4">
+          <div class="inner2 container cad dark-mode-card">
+            <header class="d-flex align-items-start gap-3">
+              <img
+                class="img-fluid"
+                src="./assets/images/logo-dom-snapshot.svg"
+              />
+              <div class="text">
+                <h4 class="dark-mode-head">DOM</h4>
+                <p class="dark-mode-para">
+                  Snapshot Capture and export DOM structures quickly.
+                </p>
+              </div>
+            </header>
+            <footer
+              class="d-flex justify-content-between align-items-center pt-4"
+            >
+              <button class="dark-mode-button mt-4" id="remove" type="button">
+                Remove
+              </button>
+              <label>
+                <input type="checkbox" class="toggle-checkbox" />
+                <div class="toggle-switch"></div>
+              </label>
+            </footer>
+          </div>
+        </div>
+        <div class="cardMain col-12 col-md-6 col-lg-4">
+          <div class="inner2 container cad dark-mode-card">
+            <header class="d-flex align-items-start gap-3">
+              <img
+                class="img-fluid"
+                src="./assets/images/logo-console-plus.svg"
+                alt=""
+              />
+              <div class="text">
+                <h4 class="dark-mode-head">ConsolePlus</h4>
+                <p class="dark-mode-para">
+                  Enhanced developer console with advanced filtering and
+                  logging.
+                </p>
+              </div>
+            </header>
+            <footer
+              class="d-flex justify-content-between align-items-center pt-4"
+            >
+              <button class="dark-mode-button mt-4" id="remove" type="button">
+                Remove
+              </button>
+              <label>
+                <input type="checkbox" class="toggle-checkbox" checked />
+                <div class="toggle-switch"></div>
+              </label>
+            </footer>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="attribution text-center text-secondary my-3">
+      Challenge by
+      <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
+      Coded by <a href="#">Your Name Here</a>.
+    </div>
+    <!-- ^ sweetAlert Library -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <!-- ^ Bootstrap js library -->
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <!-- ^ my js File -->
+    <script src="./js/index.js"></script>
+  </body>
+</html>

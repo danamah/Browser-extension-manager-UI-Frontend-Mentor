@@ -1,0 +1,179 @@
+:root{
+    --sec-color:#2F364B;
+}
+.light-mode-body{
+    background-color: #EBF2FC;
+}
+.dark-mode-body{
+    background: linear-gradient(to top, #091540, #040918);
+}
+.dark-mode-nav{
+    background-color: var(--sec-color);
+}
+.light-mode-nav{
+    background-color: white;
+}
+.light-mode-list{
+    background-color: rgb(255, 242, 217);
+    color: black;
+}
+.dark-mode-list{
+    background-color:#545969;
+    color: rgb(214, 226, 245);
+}
+body {
+  background-repeat: no-repeat;
+  min-height: 100vh;
+}
+
+div.nav{
+    padding: 5px 10px;
+    border-radius: 8px;
+    -webkit-border-radius: 8px;
+    -moz-border-radius: 8px;
+    -ms-border-radius: 8px;
+    -o-border-radius: 8px;
+}
+
+div.nav .mood div.icon img{
+    background-color: #54596972;
+    padding: 8px;
+    border-radius: 6px;
+    -webkit-border-radius: 6px;
+    -moz-border-radius: 6px;
+    -ms-border-radius: 6px;
+    -o-border-radius: 6px;
+    transition: 0.3s ease-in-out;
+    -webkit-transition: 0.3s ease-in-out;
+    -moz-transition: 0.3s ease-in-out;
+    -ms-transition: 0.3s ease-in-out;
+    -o-transition: 0.3s ease-in-out;
+}
+div.nav .mood div.icon:hover img{
+    background-color: #70768a;
+}
+
+div.list ul li{
+    cursor: pointer;
+    padding: 6px 14px;
+    border-radius: 90px;
+    -webkit-border-radius: 90px;
+    -moz-border-radius: 90px;
+    -ms-border-radius: 90px;
+    -o-border-radius: 90px;
+    transition: 0.3s ease-in-out;
+    -webkit-transition: 0.3s ease-in-out;
+    -moz-transition: 0.3s ease-in-out;
+    -ms-transition: 0.3s ease-in-out;
+    -o-transition: 0.3s ease-in-out;
+    font-size: 14px;
+}
+div.list ul li:hover{
+    color: white;
+    background-color: #F25C54;
+}
+.active{
+    color: white !important;
+    background-color: #F25C54 !important;
+}
+/* ~ cards */
+div.cards .inner div.cad{
+    padding-block: 12px;
+    border-radius: 10px;
+    -webkit-border-radius: 10px;
+    -moz-border-radius: 10px;
+    -ms-border-radius: 10px;
+    -o-border-radius: 10px;
+    min-height: 215px;
+}
+.dark-mode-head{
+    color:rgb(251, 253, 254);
+}
+.dark-mode-para{
+    color:rgb(199, 199, 199);
+}
+.light-mode-head{
+    color: black;
+}
+.light-mode-para{
+    color:rgb(84, 89, 105)
+}
+.dark-mode-card{
+    background-color: #212636;
+}
+.light-mode-card{
+    background-color: white;
+}
+.dark-mode-button{
+    background-color: hsl(226, 11%, 37%);
+    border-color: transparent;
+    padding: 0px 10px;
+    border-radius: 90px;
+    -webkit-border-radius: 90px;
+    -moz-border-radius: 90px;
+    -ms-border-radius: 90px;
+    -o-border-radius: 90px;
+    color: rgb(214, 226, 245);;
+}
+.light-mode-button{
+    background-color: rgb(255, 242, 217);
+    color: black;
+    border-color: transparent;
+    padding: 0px 10px;
+    border-radius: 90px;
+    -webkit-border-radius: 90px;
+    -moz-border-radius: 90px;
+    -ms-border-radius: 90px;
+    -o-border-radius: 90px;
+}
+div.cards .inner div.cad footer button{
+    transition: 0.3s ease-in-out;
+    -webkit-transition: 0.3s ease-in-out;
+    -moz-transition: 0.3s ease-in-out;
+    -ms-transition: 0.3s ease-in-out;
+    -o-transition: 0.3s ease-in-out;
+}
+div.cards .inner div.cad footer button:hover{
+    background-color: #F25C54;
+    color: white;
+}
+.toggle-checkbox{
+    appearance: none;
+}
+.toggle-switch{
+    background-color: #2F364B;
+    width: 60px;
+    height: 32px;
+    border-radius: 90px;
+    -webkit-border-radius: 90px;
+    -moz-border-radius: 90px;
+    -ms-border-radius: 90px;
+    -o-border-radius: 90px;
+    position: relative;
+    transition: 0.3s ease-in-out;
+    -webkit-transition: 0.3s ease-in-out;
+    -moz-transition: 0.3s ease-in-out;
+    -ms-transition: 0.3s ease-in-out;
+    -o-transition: 0.3s ease-in-out;
+    cursor: pointer;
+}
+.toggle-switch::before {
+    content: '';
+    position: absolute;
+    background-color: white;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    -webkit-border-radius: 50%;
+    -moz-border-radius: 50%;
+    -ms-border-radius: 50%;
+    -o-border-radius: 50%;
+    top: 4px;
+    left: 4px;
+}
+.toggle-checkbox:checked + .toggle-switch{
+    background-color: #F25C54;
+}
+.toggle-checkbox:checked + .toggle-switch::before{
+    left: 32px;
+}
